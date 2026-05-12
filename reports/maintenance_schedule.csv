@@ -1,0 +1,6 @@
+equipment_id,latest_timestamp,max_failure_prob,mean_failure_prob,risk_tier,recommended_action,top_trigger_signals
+M1,2024-12-31 23:00:00,1.0,0.0593,High Risk,Schedule maintenance within 24 hours,"vibration(z=1.35), oil_level(z=1.19), rotational_speed(z=0.49)"
+M2,2024-12-31 23:00:00,1.0,0.0657,High Risk,Schedule maintenance within 24 hours,"pressure(z=1.23), temperature(z=0.85), vibration(z=0.84)"
+M3,2024-12-31 23:00:00,1.0,0.0699,High Risk,Schedule maintenance within 24 hours,"pressure(z=1.49), temperature(z=0.86), vibration(z=0.51)"
+M4,2024-12-31 23:00:00,1.0,0.052,High Risk,Schedule maintenance within 24 hours,"temperature(z=1.42), vibration(z=1.00), pressure(z=0.81)"
+M5,2024-12-31 23:00:00,1.0,0.0659,High Risk,Schedule maintenance within 24 hours,"rotational_speed(z=1.32), oil_level(z=1.22), vibration(z=1.10)"
